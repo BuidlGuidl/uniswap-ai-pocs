@@ -1,0 +1,12 @@
+[submodule "01-cca-auction-setup/lib/forge-std"]
+	path = 01-cca-auction-setup/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "03-hook-settlement/lib/forge-std"]
+	path = 03-hook-settlement/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "03-hook-settlement/lib/v4-core"]
+	path = 03-hook-settlement/lib/v4-core
+	url = https://github.com/Uniswap/v4-core
+[submodule "03-hook-settlement/lib/solmate"]
+	path = 03-hook-settlement/lib/solmate
+	url = https://github.com/transmissions11/solmate

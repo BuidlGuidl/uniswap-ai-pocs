@@ -1,0 +1,9 @@
+{
+  "name": "oz-mcp-hook-tool-poc",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.12.1",
+    "@openzeppelin/contracts-mcp": "0.8.1"
+  }
+}
